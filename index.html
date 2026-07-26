@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Gisleane</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conecte-se</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Poppins:wght@300;400;600&display=swap');
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+
+  body {
+    min-height:100vh;
+    background:
+      radial-gradient(circle at 20% 15%, rgba(179,20,40,0.25), transparent 45%),
+      radial-gradient(circle at 80% 85%, rgba(179,20,40,0.18), transparent 45%),
+      #0a0a0a;
+    font-family:'Poppins', sans-serif;
+    color:#f5ede7;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow-x:hidden;
+    position:relative;
+  }
+
+  /* corações flutuantes de fundo */
+  .heart {
+    position:fixed;
+    bottom:-10%;
+    color:rgba(179,20,40,0.55);
+    font-size:22px;
+    animation: float linear infinite;
+    pointer-events:none;
+    user-select:none;
+  }
+  @keyframes float {
+    0%   { transform: translateY(0) rotate(0deg); opacity:0; }
+    10%  { opacity:1; }
+    90%  { opacity:0.8; }
+    100% { transform: translateY(-110vh) rotate(25deg); opacity:0; }
+  }
+
+  .card {
+    position:relative;
+    z-index:2;
+    width:100%;
+    max-width:420px;
+    padding:56px 32px 44px;
+    text-align:center;
+  }
+
+  .ring {
+    width:96px;
+    height:96px;
+    margin:0 auto 22px;
+    border-radius:50%;
+    border:1.5px solid rgba(179,20,40,0.7);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+  }
+  .ring::before{
+    content:'';
+    position:absolute;
+    inset:-6px;
+    border-radius:50%;
+    border:1px solid rgba(179,20,40,0.25);
+  }
+  .ring span{
+    font-size:34px;
+  }
+
+  h1 {
+    font-family:'Playfair Display', serif;
+    font-style:italic;
+    font-weight:600;
+    font-size:44px;
+    letter-spacing:0.5px;
+    background:linear-gradient(135deg,#ffffff 0%, #e8b9b9 55%, #b31428 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    line-height:1.15;
+  }
+
+  .subtitle {
+    margin-top:14px;
+    font-size:15px;
+    font-weight:300;
+    color:#cfc2bd;
+    line-height:1.6;
+    letter-spacing:0.3px;
+  }
+
+  .subtitle .accent{ color:#e2465a; }
+
+  .divider {
+    width:46px;
+    height:1px;
+    background:linear-gradient(90deg, transparent, #b31428, transparent);
+    margin:28px auto;
+  }
+
+  .btn-wrap{
+    margin-top:8px;
+  }
+
+  a.cta {
+    display:block;
+    text-decoration:none;
+    position:relative;
+    padding:19px 28px;
+    border-radius:14px;
+    background:linear-gradient(135deg,#8c0f22,#3d0509);
+    border:1px solid rgba(255,255,255,0.08);
+    color:#fff;
+    font-size:16px;
+    font-weight:600;
+    letter-spacing:0.4px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(140,15,34,0.35);
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  a.cta::before{
+    content:'';
+    position:absolute;
+    top:0; left:-75%;
+    width:50%; height:100%;
+    background:linear-gradient(120deg, transparent, rgba(255,255,255,0.25), transparent);
+    transform:skewX(-20deg);
+    animation:shine 3.2s ease-in-out infinite;
+  }
+  @keyframes shine{
+    0%   { left:-75%; }
+    50%  { left:130%; }
+    100% { left:130%; }
+  }
+  a.cta:hover{
+    transform:translateY(-2px);
+    box-shadow:0 14px 36px rgba(140,15,34,0.5);
+  }
+  a.cta .label{
+    position:relative;
+    z-index:1;
+  }
+  a.cta .heart-ico{
+    margin-right:8px;
+  }
+
+  .footer-note{
+    margin-top:34px;
+    font-size:11px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:#5a4b4b;
+  }
+</style>
+</head>
+<body>
+
+  <!-- corações flutuantes -->
+  <div class="heart" style="left:8%;  font-size:18px; animation-duration:9s;  animation-delay:0s;">❤</div>
+  <div class="heart" style="left:22%; font-size:14px; animation-duration:12s; animation-delay:2s;">❤</div>
+  <div class="heart" style="left:40%; font-size:20px; animation-duration:10s; animation-delay:4s;">❤</div>
+  <div class="heart" style="left:58%; font-size:16px; animation-duration:8s;  animation-delay:1s;">❤</div>
+  <div class="heart" style="left:73%; font-size:22px; animation-duration:11s; animation-delay:3s;">❤</div>
+  <div class="heart" style="left:88%; font-size:15px; animation-duration:9.5s; animation-delay:5s;">❤</div>
+  <div class="heart" style="left:15%; font-size:12px; animation-duration:13s; animation-delay:6s;">❤</div>
+  <div class="heart" style="left:65%; font-size:18px; animation-duration:10.5s; animation-delay:2.5s;">❤</div>
+
+  <div class="card">
+    <div class="ring"><span>❤</span></div>
+
+    <h1>Vem comigo</h1>
+
+    <p class="subtitle">
+      Aqui você me conhece de um jeito <span class="accent">diferente</span> 🔥<br>
+      Clique abaixo e entra no meu mundo.
+    </p>
+
+    <div class="divider"></div>
+
+    <div class="btn-wrap">
+      <!-- troque o href abaixo pelo seu link final -->
+      <a class="cta" href="https://t.me/d4rkflixxx_bot" target="_blank" rel="noopener">
+        <span class="heart-ico">❤</span><span class="label">Vem pro grupo👀</span>
+      </a>
+    </div>
+
+    <div class="footer-note">18+ conteúdo exclusivo</div>
+  </div>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
